@@ -3,25 +3,32 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Centro de consulta de las guías internas de solicitudes de MRK.">
-  <title>Guías internas | MRK</title><link rel="stylesheet" href="styles.css?v=4">
+  <title>Guías internas | MRK</title><link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 <header class="topbar">
   <a class="brand" href="#inicio" data-home aria-label="MRK, inicio"><img src="logo-mrk.png" alt="MRK" class="brand-logo" width="90"><span class="brand-divider"></span><span class="brand-label">GUÍAS INTERNAS</span></a>
   <button id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
-  <nav id="nav" aria-label="Navegación principal"><a href="#inicio" data-home>Inicio</a><a href="#comercial" data-area="comercial">Comercial</a><a href="#creatividad" data-area="creatividad">Creatividad</a><a href="#compras" data-area="compras">Compras</a><a href="#produccion" data-area="produccion">Producción</a><a href="#cobertura" data-area="cobertura">Cobertura</a></nav>
+  <nav id="nav" aria-label="Navegación principal">
+    <a href="#inicio" data-home>Inicio</a>
+    <div class="nav-item"><a href="#creatividad" data-area="creatividad">Creatividad</a><div class="nav-dropdown" data-dropdown="creatividad"></div></div>
+    <div class="nav-item"><a href="#impresion" data-area="impresion">Impresión</a><div class="nav-dropdown" data-dropdown="impresion"></div></div>
+    <div class="nav-item"><a href="#compras" data-area="compras">Compras</a><div class="nav-dropdown" data-dropdown="compras"></div></div>
+    <div class="nav-item"><a href="#coberturas" data-area="coberturas">Coberturas</a><div class="nav-dropdown" data-dropdown="coberturas"></div></div>
+  </nav>
 </header>
 <main>
   <section class="hero" id="home">
-    <div class="hero-copy"><p class="eyebrow">CENTRO DE CONSULTA INTERNA <span>•</span> MRK</p><h1>IDEAS EN ACCIÓN.<br><em>Procesos claros.</em></h1><p class="hero-text">Encuentra las indicaciones para registrar y dar seguimiento a las solicitudes internas de cada área.</p><a class="primary-link" href="#areas">CONSULTAR GUÍAS <span>↗</span></a></div>
-    <div class="hero-art" aria-hidden="true"><div class="circle circle-a"></div><div class="circle circle-b"></div><div class="circle circle-c"></div><div class="art-card"><span>MRK / PROCESOS</span><b>01—05</b><small>GUÍAS INTERNAS</small></div></div>
-    <div class="hero-index">01 <span>/</span> 05</div>
+    <div class="hero-copy"><p class="eyebrow">CENTRO DE CONSULTA INTERNA <span>•</span> MRK</p><h1>IDEAS EN ACCIÓN.<br><em>Procesos claros.</em></h1><p class="hero-text">Consulta las indicaciones disponibles para registrar y dar seguimiento a solicitudes internas de MRK.</p><a class="primary-link" href="#areas">CONSULTAR GUÍAS <span>↗</span></a></div>
+    <div class="hero-art" aria-hidden="true"><div class="circle circle-a"></div><div class="circle circle-b"></div><div class="circle circle-c"></div><div class="art-card"><span>MRK / PROCESOS</span><b>01—04</b><small>GUÍAS INTERNAS</small></div></div>
+    <div class="hero-index">01 <span>/</span> 04</div>
   </section>
+  <section class="why-requests" id="importancia"><div class="why-copy"><p class="eyebrow">UNA MEJOR ORGANIZACIÓN COMIENZA CON CADA SOLICITUD</p><h2>¿POR QUÉ ES IMPORTANTE REGISTRAR LAS SOLICITUDES?</h2><p>Registrar cada requerimiento en la tabla correspondiente permite mantener la información organizada y disponible para las personas involucradas. También facilita la coordinación entre áreas y el seguimiento de cada trabajo.</p></div><div class="benefits"><article><span>01</span><div><h3>Organización</h3><p>Centraliza la información y mantiene un registro de cada solicitud.</p></div></article><article><span>02</span><div><h3>Comunicación</h3><p>Facilita que cada área cuente con los datos necesarios para atender los requerimientos.</p></div></article><article><span>03</span><div><h3>Seguimiento</h3><p>Permite consultar la información y el estado registrado de cada solicitud.</p></div></article><article><span>04</span><div><h3>Coordinación</h3><p>Contribuye a planificar y organizar el trabajo entre las distintas áreas.</p></div></article></div></section>
   <section class="intro" id="areas"><div><p class="eyebrow">BIBLIOTECA DE PROCEDIMIENTOS</p><h2>SELECCIONA UN ÁREA</h2></div><p>Consulta la guía correspondiente al tipo de solicitud que necesitas realizar.</p></section>
-  <section class="cards" id="cards" aria-label="Áreas disponibles"></section>
-  <section id="guide" class="guide hidden"><button id="back" class="back">← VOLVER A LAS ÁREAS</button><div class="guidehead"><div><p id="tag" class="eyebrow">GUÍA INTERNA</p><h2 id="title"></h2><p id="desc" class="guide-desc"></p></div><strong id="num"></strong></div><div id="steps" class="steps"></div><p class="notice"><b>DOCUMENTACIÓN EN DESARROLLO</b><br>El contenido de este apartado es una estructura preliminar. Los pasos y requisitos deberán completarse y validarse con el responsable del área antes de su publicación interna.</p></section>
-  <section class="bottom"><div><p class="eyebrow">UNA HERRAMIENTA PARA EL EQUIPO</p><h2>REGISTRA TU SOLICITUD CON LA INFORMACIÓN COMPLETA.</h2></div><p>Revisa las indicaciones del área correspondiente antes de enviar el formulario. Así facilitas la revisión y el seguimiento de tu solicitud.</p></section>
+  <section class="cards" id="cards" aria-label="Guías disponibles"></section>
+  <section id="guide" class="guide hidden" aria-live="polite"><button id="back" class="back">← VOLVER A LAS ÁREAS</button><div class="guidehead"><div><p id="tag" class="eyebrow">GUÍA INTERNA</p><h2 id="title"></h2><p id="desc" class="guide-desc"></p></div><strong id="num"></strong></div><div id="guideContent"></div><div id="validationNote" class="notice"></div></section>
+  <section class="bottom"><div><p class="eyebrow">UNA HERRAMIENTA PARA EL EQUIPO</p><h2>REGISTRA TU SOLICITUD CON LA INFORMACIÓN COMPLETA.</h2></div><p>Consulta las indicaciones del área correspondiente y utiliza la tabla o el formulario indicado para mantener la información centralizada.</p></section>
 </main>
-<footer><img src="logo-mrk.png" alt="MRK" class="footer-logo" width="48" height="15" style="width:48px;height:auto;max-width:48px;max-height:26px;object-fit:contain;flex:0 0 48px"><span>GUÍAS INTERNAS · MATERIAL DE CONSULTA INTERNA</span><span>MERAKI S. DE R. L.</span></footer>
-<script src="script.js"></script>
+<footer><img src="logo-mrk.png" alt="MRK" class="footer-logo" width="48" height="15"><span>GUÍAS INTERNAS · MATERIAL DE CONSULTA INTERNA</span><span>MERAKI S. DE R. L.</span></footer>
+<script src="script.js?v=9"></script>
 </body></html>
