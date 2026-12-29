@@ -1,7 +1,0 @@
-PORTAL INTERNO MRK
-Abre index.html en tu navegador para consultar el portal.
-Mantén las carpetas CSS, JS, IMG y FILES junto al archivo index.html.
-El proceso de Creatividad cuenta con una guía detallada. Impresión, Compras y Coberturas incluyen una orientación básica inicial, pendiente de validación y ajuste con los procedimientos y campos reales de cada tabla.
-Las capturas de Zoho utilizadas en la guía están guardadas en IMG.
-El carrusel de inicio ya incluye cuatro fotografías placeholder de Unsplash. Requiere conexión a internet para cargarlas. Puedes reemplazar las URL de fondo de cada elemento .slide en index.html por fotografías propias.
-El encabezado utiliza IMG/logo-mrk.png; si no aparece, agrega el logo oficial con ese nombre.
