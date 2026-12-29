@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MRK | Portal interno</title>
+<link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#" data-home><img src="IMG/logo-mrk.png" alt="MRK"><i></i><span>PORTAL INTERNO</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+  <nav id="nav">
+    <a href="#" data-home class="active">Inicio</a>
+    <div class="nav-dropdown" data-nav-category="creatividad"><a href="#" data-category="creatividad">Creatividad <span class="chevron">⌄</span></a><div class="dropdown-menu" data-dropdown-menu="creatividad"></div></div>
+    <div class="nav-dropdown" data-nav-category="impresion"><a href="#" data-category="impresion">Impresión <span class="chevron">⌄</span></a><div class="dropdown-menu" data-dropdown-menu="impresion"></div></div>
+    <div class="nav-dropdown" data-nav-category="compras"><a href="#" data-category="compras">Compras <span class="chevron">⌄</span></a><div class="dropdown-menu" data-dropdown-menu="compras"></div></div>
+    <div class="nav-dropdown" data-nav-category="coberturas"><a href="#" data-category="coberturas">Coberturas <span class="chevron">⌄</span></a><div class="dropdown-menu" data-dropdown-menu="coberturas"></div></div>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="view active">
+  <section class="hero">
+    <div class="slides">
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85')" role="img" aria-label="Oficina creativa"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2000&q=85')" role="img" aria-label="Espacio de trabajo"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2000&q=85')" role="img" aria-label="Estudio de diseño"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=2000&q=85')" role="img" aria-label="Mesa de trabajo creativa"></div>
+    </div>
+    <div class="overlay"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">CENTRO DE CONSULTA INTERNA · MRK</p>
+      <h1>IDEAS EN ACCIÓN.<br><b>Procesos claros.</b></h1>
+      <p>Consulta la documentación disponible para conocer y gestionar los procesos internos de MRK.</p>
+      <a class="gold-button" href="#categories">CONSULTAR PROCESOS ↗</a>
+    </div>
+    <div class="pagination"><b id="slideNumber">01</b> / 04</div>
+  </section>
+
+  <section class="importance">
+    <div>
+      <p class="eyebrow">UNA MEJOR ORGANIZACIÓN COMIENZA CON CADA SOLICITUD</p>
+      <h2>¿POR QUÉ ES IMPORTANTE REGISTRAR LAS SOLICITUDES?</h2>
+      <p class="muted">Registrar cada requerimiento en el proceso correspondiente permite mantener la información organizada y disponible para las personas involucradas. También facilita la coordinación entre áreas y el seguimiento de cada trabajo.</p>
+    </div>
+    <div class="benefits">
+      <article><b>01</b><div><h3>Organización</h3><p>Centraliza la información y mantiene un registro de cada solicitud.</p></div></article>
+      <article><b>02</b><div><h3>Comunicación</h3><p>Facilita que cada área cuente con los datos necesarios.</p></div></article>
+      <article><b>03</b><div><h3>Seguimiento</h3><p>Permite consultar la información y el estado de cada requerimiento.</p></div></article>
+      <article><b>04</b><div><h3>Coordinación</h3><p>Contribuye a planificar y organizar el trabajo entre áreas.</p></div></article>
+    </div>
+  </section>
+
+  <section class="categories" id="categories">
+    <div class="section-heading"><div><p class="eyebrow">BIBLIOTECA DE PROCEDIMIENTOS</p><h2>SELECCIONA UN ÁREA</h2></div><p class="muted">Consulta la documentación correspondiente al proceso que necesitas conocer.</p></div>
+    <div class="cards">
+      <button class="category-card" data-category="creatividad"><small>GUÍA 01</small><span>↗</span><h3>Creatividad</h3><p>Proceso para registrar solicitudes de diseño, gestionar propuestas, cambios y aprobación.</p><b>CONSULTAR PROCESO ↗</b></button>
+      <button class="category-card" data-category="impresion"><small>GUÍA 02</small><span>↗</span><h3>Impresión</h3><p>Documentación para consultar la información y el estado de los trabajos de impresión.</p><b>CONSULTAR PROCESO ↗</b></button>
+      <button class="category-card" data-category="compras"><small>GUÍA 03</small><span>↗</span><h3>Compras</h3><p>Documentación para registrar y consultar requerimientos de materiales y adquisiciones.</p><b>CONSULTAR PROCESO ↗</b></button>
+      <button class="category-card" data-category="coberturas"><small>GUÍA 04</small><span>↗</span><h3>Coberturas</h3><p>Documentación para organizar información de montajes, eventos y activaciones.</p><b>CONSULTAR PROCESO ↗</b></button>
+    </div>
+  </section>
+</section>
+
+<section id="process" class="view process">
+  <aside class="sidebar"><p class="eyebrow">PORTAL INTERNO</p><h2 id="processTitle">Creatividad</h2><p id="processSubtitle">Documentación del proceso.</p><nav id="processMenu"></nav></aside>
+  <section class="process-content"><div class="process-top"><button data-home>← Volver al inicio</button><small id="processCount"></small></div><div id="pages"></div></section>
+</section>
+</main>
+
+<footer><div class="footer-brand"><img src="IMG/logo-mrk-blanco.webp" alt="Logo MRK en blanco"><span>PORTAL INTERNO</span></div><p>Centro de documentación de procesos internos.</p></footer>
+<script src="JS/script.js"></script>
+</body>
+</html>
